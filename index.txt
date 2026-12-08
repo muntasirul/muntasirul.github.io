@@ -1,20 +1,21 @@
-N. M. Muntasirul Haque — AI/ML Graduate & Developer
+N. M. Muntasirul Haque | CSE Graduate, AI/ML, Data & Software
 Skip to content
 mh
 .
 Projects
 Research
+Achievements
 Background
 Contact
 Let’s talk
-OPEN TO AI/ML INTERNSHIPS
+OPEN TO AI/ML, DATA & SOFTWARE ROLES
 N. M. Muntasirul
 Haque.
-AI/ML Graduate
+CSE Graduate
 /
-Deep Learning & Computer Vision
+AI/ML, Data & Software Development
 I turn curiosity into intelligent systems.
-Exploring computer vision, voice interaction, and the web from research to working applications.
+Building across deep learning, computer vision, NLP, generative AI, and full-stack web development, from research to production-oriented workflows.
 Explore my work
 Download CV
 Dhaka, Bangladesh
@@ -29,7 +30,7 @@ THE PERSON BEHIND THE PROJECTS
 01
 Computer vision
 02
-AI Agent Automation
+Multimodal & GenAI
 03
 Full-stack development
 01 /
@@ -41,41 +42,52 @@ Practical, hands-on development.
 All work
 03
 Computer vision
-AI & NLP
+Multimodal & NLP
 Full-stack
 3 projects
 COMPUTER VISION
-01 — 2026
+01 / 2026
 Detection → Classification
 Concept illustration
 FEATURED RESEARCH PROJECT
 Blood Cell Detection
 & Classification
-A two-stage deep learning pipeline for identifying blood cells in full-resolution microscopy images.
-My contribution: developing the detection and classification pipeline, from preprocessing through model evaluation.
+A two-stage deep learning pipeline for blood-cell detection and classification on full-resolution microscopy images.
+Achieved 0.895 mAP50–95 with YOLOv8m for detection, while Inception-ResNet-v2 reached 0.9995 accuracy and 0.9953 Macro-F1 for classification.
 Python
+PyTorch
 YOLOv8m
 Inception-ResNet-v2
+OpenCV
 View code
 Read the research
-AI & NLP
-02 — 2026
-VOICE
+MULTIMODAL AI & ACCESSIBILITY
+02 / 2026
+HEAD + VOICE
 →
-INTENT
+mDeBERTa · MLX
 →
 ACTION
-Human language. Desktop actions.
+Offline assistive control. 4-tier local ML.
 Concept illustration
-HANDS-FREE INTERACTION
-Desktop Navigation System
-A multimodal system that translates voice commands into desktop actions. Designed the architecture and trained and integrated speech-recognition and intent-classification models.
-Speech recognition
-NLP
-Intent classification
-Explore project
+CAPSTONE PROJECT · MULTIMODAL AI & ACCESSIBILITY
+CGR-Desktop: Hands-Free Desktop Interaction System
+An offline Windows and macOS assistive platform unifying MediaPipe tremor-filtered head-cursor control, continuous voice workflows, dictation with “Hello CGR” command escape, and numbered web automation.
+Trained and deployed a 4-tier local ML pipeline with conformal risk gating and 4-bit MLX Qwen2.5-1.5B LoRA.
+mDeBERTa-v3-Base NLU
+97.59%
+Whisper-Large-v3-Turbo
+2.14% WER
+Peak RAM (Apple M1)
+1.81 GB
+MediaPipe
+mDeBERTa-v3-Base
+Whisper-Large-v3-Turbo
+Qwen2.5-1.5B LoRA
+4-bit MLX
+View code
 FULL-STACK DEVELOPMENT
-03 — 2026
+03 / 2026
 p
 .
 Discover
@@ -83,14 +95,19 @@ Book
 Connect
 Everyday services. One connection.
 Concept illustration
-HOME SERVICES PLATFORM
+COURSE PROJECT · HOME SERVICES PLATFORM
 Proyojon
-A responsive platform connecting service bookings and provider profiles. Built authentication, session management, and the booking workflows from end to end.
+A responsive full-stack home services provider platform built with HTML5, CSS3, Node.js, Express.js, MongoDB, and RESTful APIs.
+Implemented authentication, session management, service booking, and provider-profile workflows from end to end.
+HTML5
+CSS3
+JavaScript
 Node.js
 Express.js
 MongoDB
-REST APIs
-Explore project
+RESTful APIs
+Live demo
+View code
 Built with curiosity. Documented with care.
 More on GitHub
 02 /
@@ -122,38 +139,70 @@ DOI
 Code
 DOI: 10.1109/ICIICE69672.2026.11565405
 03 /
+ACHIEVEMENTS
+Tested under
+competition.
+Applying AI engineering and rapid problem-solving in competitive inter-university hackathons.
+01 HACKATHON FINALIST
+FINALIST · TOP 38
+DEC 2026
+NeuraHack 2026: Inter-University AI Hackathon
+Organized by NSUCEC · North South University, Dhaka
+Presented by BYD · AI and Tech Partner: Poridhi.io
+Competing field
+Inter-university teams
+350
+Preliminary round
+Teams advanced
+60
+Final round
+Team ranking
+Top 38
+350 teams competed and 60 cleared the preliminary round; our team ranked in the top 38 and reached the final round.
+04 /
 BACKGROUND
 Learning. Building.
 Taking initiative.
 My full CV
-Education & training
+Education
 SEPTEMBER 2026 · GRADUATED
-BSc in Computer Science
+B.Sc. in Computer Science
 & Engineering
 North South University
-Major in Artificial Intelligence
+Major in Artificial Intelligence · Dhaka, Bangladesh
+2020 · GPA 5.00 / 5.00
+Higher Secondary Certificate (HSC), Science Group
+Government Bangla College
 Dhaka, Bangladesh
-WORKSHOP · CERTIFICATE OF PARTICIPATION
-Automate Smarter:
-AI Workflows in Action
-NSU Startups Next & Ostad
-Completed a workshop on building AI automation workflows with n8n.
 Leadership & activities
 01
+NSU Computer & Engineering Club (NSUCEC)
+Former In-Charge of Logistics and Operations; coordinated event logistics and on-site operations.
+02
 NSU Shanskritik Sangathan (NSUSS)
 Former In-Charge of Promotion. Coordinated event Promotions and Decorations.
-02
-NSU Computer & Engineering Club (NSUCEC)
-Former In-Charge of Logistics and Operations. Coordinated event logistics and on-site operations.
 03
-NSU Bit Arena
-Volunteer, Operations In-Charge. Managed volunteer operations and received a certificate of participation.
-04 /
+NSUCEC Bit-Arena Event
+Event Volunteer; supported on-site operations.
+Certifications & training
+SEP–OCT 2026 · MASTERCLASS
+Cornell Tech AI & Society Masterclass
+NSU ACM & Dept. of ECE
+3-day masterclass by Prof. Mor Naaman on Generative AI, trust, and privacy.
+OCT 26, 2026 · COMMUNITY EVENT
+GitHub Dev Days 2026, Dhaka
+Microsoft Campus Club DIU & NSUCEC
+Developer community event.
+2026 · WORKSHOP
+Automate Smarter: AI Workflows in Action
+NSU Startups Next & Ostad
+Workshop on building AI automation workflows with n8n.
+05 /
 A LITTLE ABOUT ME
 Always curious.
 Always building.
-I’m a Computer Science and Engineering graduate from North South University, majoring in AI. My work connects deep learning, computer vision, natural language processing, and full-stack development.
-I enjoy the process of taking an idea through data preparation, model evaluation, and application development. I’m looking for an AI/ML internship where I can contribute to research, documentation, and production-oriented workflows.
+I’m a recent Computer Science and Engineering graduate (Major in AI) from North South University with hands-on experience in deep learning, computer vision, NLP, generative AI, and full-stack web development.
+From co-authoring an IEEE-indexed medical imaging paper to building AI and web applications from system design through implementation, I’m seeking a position as an AI/ML Engineer, Data Analyst/Scientist, or Software Developer with a focus on research, documentation, and production-oriented workflows.
 Bengali
 Fluent
 English
@@ -165,45 +214,64 @@ Programming
 Python
 C++
 Java
-The foundation across my projects.
+Core languages across AI systems and software development.
 02
 Machine learning
+Supervised Learning
+Classification & Regression
+Model Evaluation
+Structured modeling, validation, and evaluation pipelines.
+03
+Deep learning
+CNNs
+Vision Transformers
+Neural architectures for visual and multimodal tasks.
+04
+Computer vision
+Image Classification
+Object Detection
+OpenCV
+Ultralytics (YOLO)
+MediaPipe
+Applied in blood-cell microscopy and head-cursor tracking.
+05
+NLP & speech
+Speech Recognition (Whisper)
+Intent Classification (mDeBERTa)
+Voice Command Processing
+Powering CGR-Desktop’s offline voice interaction pipeline.
+06
+Generative AI
+RAG
+AI Agents
+LangChain
+MCP
+LoRA Fine-Tuning
+4-bit Quantization
+Local quantized LLMs, retrieval, and agentic workflows.
+07
+Frameworks & libraries
 PyTorch
 TensorFlow
 scikit-learn
-OpenCV
 pandas
 NumPy
-Ultralytics
-Data preparation, training, and evaluation.
-03
-AI & deep learning
-CNNs
-Vision Transformers
-Supervised learning
-Computer vision
-Classification & regression
-Model evaluation
-Applied in blood-cell detection and classification.
-04
-Natural language
-Speech recognition
-Intent classification
-Voice command processing
-Behind the Desktop Navigation System.
-05
+MLX
+Training, data analysis, and Apple Silicon local inference.
+08
 Web development
 HTML5
 CSS3
+JavaScript
 Node.js
 Express.js
 MongoDB
 RESTful APIs
-Bringing Proyojon’s workflows to life.
-06
+Full-stack workflows powering Proyojon and web applications.
+09
 Automation
-n8n workflow automation
-Explored through hands-on workshop training.
+n8n Workflow Automation
+AI workflow orchestration and process automation.
 ACADEMIC REFERENCES
 People to connect with.
 SM
@@ -217,10 +285,10 @@ North South University
 OPEN TO THE NEXT OPPORTUNITY
 Let’s build something
 worth exploring.
-Have an AI/ML internship, a research opportunity, or an idea to share?
+Have an AI/ML Engineer, Data, or Software Developer role, a research opportunity, or an idea to share?
 I’d love to hear about it.
 n.m.muntasirulhaque@gmail.com
-+880 1778-879556
+Dhaka, Bangladesh
 GitHub
 LinkedIn
 Resume
