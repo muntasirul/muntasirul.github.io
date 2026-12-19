@@ -6,7 +6,7 @@
 
 ## About
 
-Recent Computer Science and Engineering graduate (Major in AI) from North South University with hands-on experience in deep learning, computer vision, NLP, generative AI, and full-stack web development. Co-authored an IEEE-indexed conference paper on a two-stage blood-cell detection and classification pipeline and built AI and web applications from system design through implementation. Seeking a position as an AI/ML Engineer, Data Analyst/Scientist, or Software Developer with a focus on research, documentation, and production-oriented workflows.
+Recent Computer Science and Engineering graduate (Major in AI) from North South University with hands-on experience in deep learning, computer vision, NLP, generative AI, and full-stack web development. Co-authored an IEEE-indexed paper on blood-cell detection and classification and built AI and web applications from system design through implementation. Seeking a position as an AI/ML Engineer, Data Analyst/Scientist, or Software Developer with a focus on research, documentation, and production-oriented workflows.
 
 Based in Dhaka, Bangladesh. Bengali: fluent; English: professional.
 
@@ -17,15 +17,15 @@ Based in Dhaka, Bangladesh. Bengali: fluent; English: professional.
 
 ## Technical Skills
 
-- **Programming:** Python, C++, Java
-- **Machine Learning:** Supervised Learning, Classification and Regression, Model Evaluation
-- **Deep Learning:** CNNs, Vision Transformers
+- **Programming:** Python, C++, Java, TypeScript
+- **Machine Learning:** Supervised Learning, Classification and Regression, Model Evaluation, CNNs, Vision Transformers
 - **Computer Vision:** Image Classification, Object Detection, OpenCV, Ultralytics (YOLO), MediaPipe
 - **NLP and Speech:** Speech Recognition (Whisper), Intent Classification (mDeBERTa), Voice Command Processing
-- **Generative AI:** RAG, AI Agents, LangChain, MCP, LoRA Fine-Tuning, 4-bit Quantization
-- **Frameworks and Libraries:** PyTorch, TensorFlow, scikit-learn, pandas, NumPy, MLX
-- **Web Development:** HTML5, CSS3, JavaScript, Node.js, Express.js, MongoDB, RESTful APIs
-- **Automation:** n8n Workflow Automation
+- **Generative AI:** RAG, AI Agents, LangChain, LangGraph, MCP, LoRA Fine-Tuning, 4-bit Quantization
+- **Frameworks and Tools:** PyTorch, TensorFlow, scikit-learn, pandas, NumPy, MLX, n8n
+- **Web Development:** HTML5, CSS3, JavaScript, React, Next.js, Vite, Tailwind CSS, Leaflet, Recharts, RESTful APIs
+- **Backend and Databases:** Node.js, Express.js, FastAPI, PostgreSQL (Prisma, pgvector), MongoDB, SQLite, Redis (BullMQ)
+- **Deployment:** Docker, GitHub Actions, GitHub Pages, Vercel, Render
 
 ## Research
 
@@ -40,29 +40,40 @@ Developed a two-stage pipeline for blood-cell detection and classification on fu
 | Classification | Inception-ResNet-v2 | Accuracy | 0.9995 |
 | Classification | Inception-ResNet-v2 | Macro-F1 | 0.9953 |
 
-[IEEE Xplore](https://ieeexplore.ieee.org/document/11565405/) · [DOI: 10.1109/ICIICE69672.2026.11565405](https://doi.org/10.1109/ICIICE69672.2026.11565405) · [Code](https://github.com/muntasirul/Detection-and-Classification-of-Peripheral-Blood-Cells)
+[IEEE Xplore](https://ieeexplore.ieee.org/document/11565405/) · [DOI: 10.1109/ICIICE69672.2026.11565405](https://doi.org/10.1109/ICIICE69672.2026.11565405) · [Code](https://github.com/muntasirul/Detection-and-Classification-of-Peripheral-Blood-Cells-in-Microscopic-Images-using-Deep-Learning)
 
 ## Projects
 
-### CGR-Desktop: Hands-Free Desktop Interaction System | Multimodal AI & Accessibility (2026)
+### ClearPort AI | AI Trade Compliance & Maritime Logistics Platform (AIBC 2026, Dec 2026)
 
-Capstone project: built an offline Windows and macOS assistive platform unifying MediaPipe tremor-filtered head-cursor control, continuous voice workflows, dictation with "Hello CGR" command escape, and numbered web automation. Trained and deployed a 4-tier local ML pipeline (mDeBERTa-v3-Base NLU at 97.59% accuracy, conformal risk gate, 4-bit MLX Qwen2.5-1.5B LoRA, and Whisper-Large-v3-Turbo at 2.14% WER) running in 1.81 GB peak RAM on Apple M1.
+Built a full-stack multi-tenant platform with Next.js 15, React 19, FastAPI/LangGraph, PostgreSQL, and Redis/BullMQ. Engineered UCP 600 L/C and NBR HS-code document auditing (PDF/DOCX), a 4-agent streaming AI co-pilot, demurrage forecasting, and cost optimization; secured with Argon2id, CSRF, and RBAC; deployed via GitHub Actions, Vercel, and Render.
+
+[Live demo](https://clearport-ai.vercel.app/)
+
+### Dhaka NRW Command | AI Water Loss & Leak Prioritization Platform (NeuraHack 2026, Dec 2026)
+
+Built a full-stack dual-panel platform with React 18, TypeScript, Vite, Leaflet, Recharts, FastAPI, SQLite (WAL), and REST APIs. Engineered 5-role AI leak prioritization (CUSUM/IsolationForest, bilingual Bangla/English NLP, monotonic HistGradientBoosting, Bangla alerts) with PII redaction, audit logs, and failover; deployed via Docker and GitHub Pages.
+
+[Live demo](https://muntasirul.github.io/dhaka-nrw-command-platform/) · [GitHub repository](https://github.com/muntasirul/dhaka-nrw-command-platform)
+
+### CGR-Desktop: Hands-Free Desktop Interaction System | Multimodal AI & Accessibility (Capstone, 2026)
+
+Built an offline Windows and macOS assistive platform unifying MediaPipe tremor-filtered head-cursor control, continuous voice workflows, dictation with "Hello CGR" command escape, and numbered web automation. Trained and deployed a 4-tier local ML pipeline (mDeBERTa-v3-Base NLU at 97.59% accuracy, conformal risk gate, 4-bit MLX Qwen2.5-1.5B LoRA, and Whisper-Large-v3-Turbo at 2.14% WER) running in 1.81 GB peak RAM on Apple M1.
 
 [GitHub repository](https://github.com/muntasirul/Handsfree-Desktop-Interaction-system)
 
-### Proyojon | Home Services Provider Platform (2026)
+### Proyojon | Home Services Provider Platform (Course Project, 2026)
 
-Course project: built a responsive full-stack platform with HTML5, CSS3, JavaScript, Node.js, Express.js, MongoDB, and RESTful APIs. Implemented authentication, session management, service booking, and provider-profile workflows.
+Built a responsive full-stack platform with HTML5, CSS3, JavaScript, Node.js, Express.js, MongoDB, and RESTful APIs. Implemented authentication, session management, service booking, and provider-profile workflows.
 
-[Live demo (frontend)](https://muntasirul.github.io/Home-services-provider-platform-Proyojon-/) · [GitHub repository](https://github.com/muntasirul/Home-services-provider-platform-Proyojon)
+[Live demo (frontend)](https://muntasirul.github.io/Home-services-provider-platform-Proyojon-/) · [GitHub repository](https://github.com/muntasirul/Home-services-provider-platform-Proyojon-)
 
-The homepage also features the blood-cell research project described above.
+The homepage also features the IEEE blood-cell detection and classification research project described above.
 
 ## Achievements
 
-**NeuraHack 2026 | Inter-University AI Hackathon** (Dec 2026)  
-Organized by NSUCEC at North South University, Dhaka · Presented by BYD · AI and Tech Partner: Poridhi.io  
-350 teams competed and 60 cleared the preliminary round; our team ranked in the top 38 and reached the final round.
+- **International AI Builders Congress 2026 | Cloud Camp BD** (Dec 2026): Cleared the preliminary round among 1,124 teams; final round on Dec 26 at DIU (IndustrySphere AI, Supply Chain Nexus).
+- **NeuraHack 2026 | Inter-University AI Hackathon** (Dec 2026): Organized by NSUCEC at North South University, Dhaka · Presented by BYD · AI and Tech Partner: Poridhi.io. 350 teams competed and 60 cleared the preliminary round; our team ranked in the top 38 and reached the final round.
 
 ## Certifications and Training
 

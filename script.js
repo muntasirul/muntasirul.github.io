@@ -63,12 +63,16 @@
   window.addEventListener('resize', updateActiveNav);
   updateActiveNav();
 
-  // Filters never gate access to content; all three projects are visible by default.
+  // Filters never gate access to content; all projects are visible by default.
   const filters = document.querySelector('.filters');
   const projects = [...document.querySelectorAll('.project[data-category]')];
   function filterProjects(category) {
     let count = 0;
-    projects.forEach(project => { project.hidden = category !== 'all' && project.dataset.category !== category; if (!project.hidden) count++; });
+    projects.forEach(project => {
+      const categories = (project.dataset.category || '').split(/\s+/);
+      project.hidden = category !== 'all' && !categories.includes(category);
+      if (!project.hidden) count++;
+    });
     filters?.querySelectorAll('button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === category)));
     const countLabel = document.querySelector('.project-count');
     if (countLabel) countLabel.textContent = `${count} ${count === 1 ? 'project' : 'projects'}`;

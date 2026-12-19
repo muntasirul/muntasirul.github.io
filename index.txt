@@ -30,9 +30,9 @@ THE PERSON BEHIND THE PROJECTS
 01
 Computer vision
 02
-Multimodal & GenAI
+AI agents & full-stack
 03
-Full-stack development
+Civic AI & multimodal
 01 /
 SELECTED WORK
 Ideas, made
@@ -40,11 +40,11 @@ real.
 Research-driven exploration.
 Practical, hands-on development.
 All work
-03
+05
+AI & Agents
 Computer vision
-Multimodal & NLP
 Full-stack
-3 projects
+5 projects
 COMPUTER VISION
 01 / 2026
 Detection → Classification
@@ -61,8 +61,55 @@ Inception-ResNet-v2
 OpenCV
 View code
 Read the research
+AI AGENTS & FULL-STACK
+02 / DEC 2026
+Trade compliance. Maritime intelligence.
+Concept illustration
+AIBC 2026 PROJECT · AI TRADE COMPLIANCE & MARITIME LOGISTICS
+ClearPort AI
+A full-stack multi-tenant platform built with Next.js 15, React 19, FastAPI/LangGraph, PostgreSQL, and Redis/BullMQ.
+Engineered UCP 600 L/C and NBR HS-code document auditing (PDF/DOCX), a 4-agent streaming AI co-pilot, demurrage forecasting, and cost optimization; secured with Argon2id, CSRF, and RBAC; deployed via GitHub Actions, Vercel, and Render.
+Streaming Co-Pilot
+4-Agent
+Document Audit
+UCP 600
+Auth & Security
+RBAC + CSRF
+Next.js 15
+React 19
+FastAPI
+LangGraph
+PostgreSQL
+Redis / BullMQ
+Vercel & Render
+Live demo
+AIBC 2026 Finalist
+CIVIC AI & GEOSPATIAL
+03 / DEC 2026
+Dual-panel command. 5-role leak AI.
+Concept illustration
+NEURAHACK 2026 PROJECT · AI WATER LOSS & LEAK PRIORITIZATION
+Dhaka NRW Command
+A full-stack dual-panel platform built with React 18, TypeScript, Vite, Leaflet, Recharts, FastAPI, SQLite (WAL), and REST APIs.
+Engineered 5-role AI leak prioritization (CUSUM/IsolationForest, bilingual Bangla/English NLP, monotonic HistGradientBoosting, Bangla alerts) with PII redaction, audit logs, and failover; deployed via Docker and GitHub Pages.
+AI Pipeline
+5-Role AI
+Citizen NLP
+Bangla / EN
+Governance
+PII + Failover
+React 18
+TypeScript
+Vite
+Leaflet
+Recharts
+FastAPI
+SQLite (WAL)
+Docker
+Live demo
+View code
 MULTIMODAL AI & ACCESSIBILITY
-02 / 2026
+04 / 2026
 HEAD + VOICE
 →
 mDeBERTa · MLX
@@ -87,7 +134,7 @@ Qwen2.5-1.5B LoRA
 4-bit MLX
 View code
 FULL-STACK DEVELOPMENT
-03 / 2026
+05 / 2026
 p
 .
 Discover
@@ -142,8 +189,24 @@ DOI: 10.1109/ICIICE69672.2026.11565405
 ACHIEVEMENTS
 Tested under
 competition.
-Applying AI engineering and rapid problem-solving in competitive inter-university hackathons.
-01 HACKATHON FINALIST
+Applying AI engineering and rapid full-stack execution in national and international hackathons.
+02 HACKATHON FINALIST
+FINALIST · 1,124 TEAMS
+DEC 2026
+International AI Builders Congress 2026: Cloud Camp BD
+IndustrySphere AI · Supply Chain Nexus
+Final round on Dec 26 at Daffodil International University (DIU)
+Competing field
+Registered teams
+1,124
+Preliminary round
+Qualification status
+Cleared
+Final round
+Track & venue
+Dec 26
+Cleared the preliminary round among 1,124 teams and advanced to the final round on Dec 26 at DIU (IndustrySphere AI, Supply Chain Nexus).
+Explore ClearPort AI
 FINALIST · TOP 38
 DEC 2026
 NeuraHack 2026: Inter-University AI Hackathon
@@ -159,6 +222,7 @@ Final round
 Team ranking
 Top 38
 350 teams competed and 60 cleared the preliminary round; our team ranked in the top 38 and reached the final round.
+Explore Dhaka NRW Command
 04 /
 BACKGROUND
 Learning. Building.
@@ -214,19 +278,17 @@ Programming
 Python
 C++
 Java
-Core languages across AI systems and software development.
+TypeScript
+Core languages across AI systems, APIs, and full-stack software.
 02
 Machine learning
 Supervised Learning
 Classification & Regression
 Model Evaluation
-Structured modeling, validation, and evaluation pipelines.
-03
-Deep learning
 CNNs
 Vision Transformers
-Neural architectures for visual and multimodal tasks.
-04
+Structured modeling, deep architectures, and rigorous evaluation.
+03
 Computer vision
 Image Classification
 Object Detection
@@ -234,44 +296,63 @@ OpenCV
 Ultralytics (YOLO)
 MediaPipe
 Applied in blood-cell microscopy and head-cursor tracking.
-05
+04
 NLP & speech
 Speech Recognition (Whisper)
 Intent Classification (mDeBERTa)
 Voice Command Processing
-Powering CGR-Desktop’s offline voice interaction pipeline.
-06
+Powering CGR-Desktop’s offline voice interaction and civic NLP.
+05
 Generative AI
 RAG
 AI Agents
 LangChain
+LangGraph
 MCP
 LoRA Fine-Tuning
 4-bit Quantization
-Local quantized LLMs, retrieval, and agentic workflows.
-07
-Frameworks & libraries
+Multi-agent co-pilots, local quantized LLMs, and retrieval flows.
+06
+Frameworks & tools
 PyTorch
 TensorFlow
 scikit-learn
 pandas
 NumPy
 MLX
-Training, data analysis, and Apple Silicon local inference.
-08
+n8n
+Training, tabular analytics, Apple Silicon inference, and workflows.
+07
 Web development
 HTML5
 CSS3
 JavaScript
+React
+Next.js
+Vite
+Tailwind CSS
+Leaflet
+Recharts
+RESTful APIs
+Interactive dashboards, maps, and responsive web applications.
+08
+Backend & databases
 Node.js
 Express.js
+FastAPI
+PostgreSQL (Prisma, pgvector)
 MongoDB
-RESTful APIs
-Full-stack workflows powering Proyojon and web applications.
+SQLite
+Redis (BullMQ)
+Multi-tenant APIs, background queues, and relational/vector stores.
 09
-Automation
-n8n Workflow Automation
-AI workflow orchestration and process automation.
+Deployment
+Docker
+GitHub Actions
+GitHub Pages
+Vercel
+Render
+Containerized services, CI/CD automation, and cloud hosting.
 ACADEMIC REFERENCES
 People to connect with.
 SM
